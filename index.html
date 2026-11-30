@@ -1417,6 +1417,7 @@
           adLoading: 'Loading…',
           adUnavailable: 'Unavailable right now.',
           secretTools: 'Test secret worlds',
+          riftNames: ['Verdant Rift', 'Amethyst Rift', 'Tidal Rift', 'Stratosphere Rift', 'Ember Rift', 'Signal Rift'],
           secretWorlds: ['Emerald Grotto', 'Amethyst Crystal Caverns', 'Sunken Atlantis', 'Solar Cyber Foundry', 'Volcanic Magma Chamber', 'Quantum Hyper-Grid'],
           returnStageBtn: (lvl) => `RETURN TO WORLD 1-${lvl}`,
           boostBtn: 'SUPER START (3 HEARTS + FIRE)',
@@ -1766,19 +1767,12 @@
   "tramp_idle": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd+UAAAAAXNSR0IArs4c6QAAALpJREFUSIljYBgFo2AUjIJRMApGAd0BIzJHUd7gP7UtuP/wAoodLMiWXchxQlH8ef8NBl5HDRT25/038FoAUwPTZzCF4T+ypXCGorzB/9WCEuR7BQcIff8CxZdMVLeBAKB7HJIMFOUN/ielV/0n13FkBamymjw52si3kBJAUvhiC0ZS44hoxYryBv+3H9rCwMDAwHD91n0GBgYGBk01RQZPOx+SLGUhrAQB1q7ZisK/dukaKdoZGBgYGAC0XTpp0Q91AwAAAABJRU5ErkJggg==",
   "tramp_jump": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOAAAAAcCAYAAAB4fbODAAAAAXNSR0IArs4c6QAAAipJREFUeJztmr1OwzAUhW9RVwY2tiiqVMGWJ0AqU6lY+xY8DUJiYWUCNn46EYknqBhKBUPVrRtDHyBMjtKQNHFj32un55sa1/Zx0ntqXztEAAAxOpLiYRAlpvtcLKei9wSADl0p4TCIkunV+UbZOp7T4eBk4/M6nm/tR9VR7aIbSspMCMMD1xALnjCIkoejY+P9jn9XhaawZ/h3mBDsjNgMKMHP/exf2SpTtir4vqx+nboAVCFmwMVy2hkTloRgv3E+WLN5W1NzceeAyDlBFV4sQQfDEcWT18b91AleU4aX2GQC/uGFAXv9gOIJn54pwyPnBFUcSA/ARXr9QHoIYE/wYgb0EWwygTrAgBbhzDmBn2AJ6gCD4Uh6CEAIGNABkHPuL1iCtgicO/oHDNgScO7oJzBgi8C5o38gBwRAEMyALQHnjubhyKlhwBaBc0dzcOXUqQFtuF2BH9otmr7rajNWFNmY4dZTcOTUXSJzbldgJ81tmrzcbjpWFGUxw62n1YkB0hnQhNvzdbGT1k5Mxkq+TVFbbj0ivpy6a1OsTBT4i+1YyepI6FWV5QmDKFFL+l3iPJ0B6zZuKqiDWvvfXd+m1zY1ufV8ReeZmIgXbj1dmizptQZYlAzbuskwiJK3j2ciIvr6XhAR0Wk/pIuzSyua3HpKM1/G8QcDPXf0ah9DbAlQa7OE0im79lmP+3lCz009rXPAp8eXjevZp91NFtv9S+txP0/ouaf3B4xyPBO7B8WHAAAAAElFTkSuQmCC",
   "trophy_idle": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAAA0tJREFUeJztmjFvEzEUx/8Qhu6RbggqSU6CBFgSsbA136GKImVFAoYOSKhiYGZAEQiJDoBgRapO/Q7XjSUqC6EFKU2pyFDp9izRMRRfbce52LF9l4J/UqRzfPE9/+/5nd+7AA6Hw+FwOBwOh8PhcDgcDofjf+KKiUGq5UZsYhxVjk++atuvPUC13Ij3tsYobqzD8zu6wzGsFbcxiXpYK24DAHMMAH6lqS3CNZWTF93ps+Guji0zeH/H9KjxPe4ckU0qokifWC034uHoAJOolxgT7Z9ic6c0c+77+z9lh1Xi0ZebM9+FQSHxPOIdKp4h5QGiyfPsbY0BAMWNdQB1mWGVCanjVnuaHBN7iHcMRwfwK81YRgSlJUAudnHx87vPTv4c0/GAtyEMCmi1p4wQYbCrfF1pASZRL5k8raxoDRIjzobqBgFggp6o7fmd5K7TtrTajTgMZuNEGldVjVLBhBfQ113GhkVIC0DUl0XniTCJesrXo1ERSloAVUzFAFoIHVHmoRwE80B14irnW/MAG+QaA1YBG0vgUglgA6sCmM4NbKAkgOd3EAYFVMuNmHxE5yVbU2pDpCMG/1u6TdtC5wWySAtAT2rQ7yIMCskWWMZo2T4R9KT434ZBAYN+F4N+lxFcFqVsMAwKzHfR/ikAYHOnJMwHCCb2BPykWu0peHvoPtlsUKmYkFYPoL1BJIJJ5qXhBCv1gEWQyhCNaSFojzNRDgMMCgBceEhabNCB3HVTkwcMC0CQLZKSypGo0iPC5MQJVgRIg4jDBzBS2LAxyTRySYZEz+tBH7hz73PmtmSqNr00+MIpvQyy9ILMLiTz/mCZqq4uK1UPsJHtLSIXAVYpSco9BtSe1nH06vDfjwEEUU5BUNnDmyK3GCAOhNk/BjOtCKXdfQBJrSFDk7LdCosmL8rh6dddNJdiK0zfZd06AP//ABv7A+PZINns2MJ0oLQSBEnebof5hZBl0FIyr/8G8eh4hLYH1Op3UaqUk/andy+Y/gePnzNt0/1+palmMIe2AEeH39j2r99Mezw6sdZfu3FdzVgB7s1Q3gbkjfYSeP3xLW7fqibtJw+fMf1vPrxk2ib76dizLM4DTAzy/cdxcswHRbrPRr8ufwBLTJmUuOj4mAAAAABJRU5ErkJggg==",
-  "trophy_press": "data:image/png;base64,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",
-  "vg_djump": "data:image/png;base64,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",
-  "vg_fall": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAn9JREFUWIXtlj9oE1Ecx78ngrgEl7TSwVI41BhqMrnVs8ultOCBSLo3QzO5BJcu0sUlZInLOejmYIhCAnecBbnUbgEhKrGxRMQMRdtFskRwOAf9PV7u7t29q6P9bnn53ft+3u/3e3+AU53qf5cSNrixuSX8wHVsT3by5ZXVqfmfPn4YiDkrOxkZVwddAEBnNBHG3rp0HgBw/+oNzw9xIgDXsb3qoIvOaBJpTKKY6qAbCxELwJsDwN6H7xhXijLcsCRiIgFE5qah4tunH7i+fm0qPp3N4Li/j3Q2AwA47u8DAO5s28IsnJGAlDInQ4IgIAB4+eCmsHmFAK5je2s7u1I1l4EQKbIElq4lMg+DSGczfyHeyAO4ju2ZhoqZ/Byb6Kh3iHJreGIIkYQZKLeGQGsoJE8KkQhgeWVVcR3bS9UaU+Oy2y8MIlEJeC0tzgL4swt4HfUOMZOfY7/fP/8Y+JZ2Sv/Za+H8whNqYT7vAcDazi4b82/Fi1cuxPEDAOudL197Ab9QgIX5vHfQ2cbk81vkSm3wIElOQtK7J7cBALlSOwAhdRfwWVhanMWerzeiNK4UkSu1GYRfQgBavb8RCYL06HJq6r8XP3+hM5qwMyRVa0RmLLIHeHPeVFaWrrEFjCtF+R7gIfxjfDlIlAVaPQ9ACjOPBeBBUrVG4ixYuiY0JknfhnGiV1BS/ROApWvsgEp6a5Ii00OP0/VzByi3hqwpqRT+29JfJjozosog1QOv7t0FAAbBA/AvHXp08I3Kx4S9iqVKUKg3AQCmoSrjShGWrgXMSWHnRpSke6BQb6JQb8I0VMU0VCUsrQTov7iiJFUCWW1sbrF+oTE+S2El+A3pnEazFl/YRQAAAABJRU5ErkJggg==",
-  "vg_hit": "data:image/png;base64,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",
-  "vg_idle": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWAAAAAgCAYAAAAsTqKUAAAAAXNSR0IArs4c6QAABPJJREFUeJztnT9oHEcUh38X0qgRaWwHFzYmxoltEgkM6RLrGnOcQQYTLr1USE3SiDRqjBo34qo0ViF3LnKQgAw6zgJzp6gTBE42imWhYKJCxHKKoEaBFJfiMpfRandvZk+7b27n91X6s7vf09s3M6u9mV2AEEIIIYQQQgghhBBCCCGEEEIIISQPFKQDICTI1Mx85O+ajXrH9DjFUvlEfT9eekj/EPh94n3pAMhppBuAtD/Ou7izCQBo7R9HbjtxaQQA8N0nn3eCMdDvvl+6/rL0h3bAPiXARX+c14cGGOZe3NlEa/841qtQ2yzubJ5JDPTL+lUM6pi6I4xhqn/jK+C8JmAY/NINQNKvuwFg4+VbHM1VjPZdTSql3xl/MIa81b9RB5znBLjul24Akv4o96N7V/HH67/w2dc3Tmx/7uZ1vNt+hXM3rwMA3m2/AgDcX6gnOgf0y/rjYjBhGOq/bwec9wS47JduANJ+nX5u5dNjUF//9OBL3F+odzDAh870Z++Xrr8s/LEdsA8JcNmv41sDbDbqnbtr60b/cZjEYAv9sv4gea1/43vAeU2Aq37pBiDtB4DVO7cT7RcWA/Az/UPkl66/rPyRHbAvCXDVD/jbAJuNeufRvas4P36xd5zD9gFmV/YSx2AD/bJ+hQ/1H3sF7EMCXPRLNwBpP4Cua2UPSc5bWAz0D49fuv6y9Id2wD4lwEU/4HcDLJbKhWaj3hmt1k783PTDz7AYbP4O+mX9gD/1H3kF7EsCXPRLNwBpv84Xn14A0L0Hr3PYPsD58Yu971/88OupfdV9+u0nzxO56ZfxS9dflv7QDtinBLjo1/GxAUbFsVGtYVb7IFTnw48/OLXPYfsAQHcwLZbKhTdLbfqHzC9df2n7+86CyHsCXPfrcfjUAIulcqE5V+lsVGu9c6DHAADY+dP4WMZi+p3wB8lr/RtPQ8trAlz1SzcAaX8wBuVXMZiS5L8W+uX90vWXlT+yA/YlAa76gzEovy8NMBgDAGBtvReH4vtroye2//Hvf9DaP+7NYBn06ot+Ob90/WXhj70C9iEBLvv1GAB41wCB/+djR/HN7lHoz++urWP1zm00G4OtQqRf1g9obSik/qJIOoU0a7/RLYisE6A/tvHK5fGB/G9+b1vfepD260g3AEl/0L3x8m1o7tUgoDp/ndFqDc25SuKl6PQPp1/Vn+v+vs+CkEzAs2+/wuzKHuI6gH7+K5fHe27b5/FK+R8vPcTUzLxYA5D2A93a21qexNh/A9lotdYdCEPORdQgAHQvHraWJzE2/dR6KTj99Kftj12KLJmAqZl5zK6YdQBx/qQdgLRfsXoG+QeSPwxe0j/y0S3stm7h+LdfMDZdiR0IJy6NhC4b31qetPbST39W/tgrYMkE2AwAcf4sRsA0/Ird1sLA+R+bfmqrFfcXS+XCtYkHvbePBOdkB4l6ZodyJ5mFQj/9aftjZ0FIJgCwGwCi/FmNgGn49XMwSP6TTsFzwQ/YvQYq6hiD7Es//Wn5+86CCAug3wdsekc1yBSsqAHAxp/GCJi2X38nnVqVp/8+Sf6nZuYTvRNPwt8PG38a0E//Wfmt34qsVoSFdaz68t3gyjEbVAcQNgDY+pMMANL+OLLIP/3005+N/z1b+dFcpW+nYrqdLfTTTz/9efIbXQHrk/HjDmq6nS30008//Xn0/wtVXBRJpPC8UAAAAABJRU5ErkJggg==",
-  "vg_jump": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAptJREFUWIXtlzGMEkEUhv81JsaGXMNhrpCQEE4kyFZ2yNEggYLEguvP4misiM01l2tsCI02XGOlxZHThGI3hMQsHB2JCdHg4QZjQkGUawwNGouxgCHD7s7sLLHTv2P37bxv3nvz3gD8178uxenhweER9wOjqRPZxdPZ3Nr6L0+f2Wyuyy5GHVeGPQBAezzn2u7dvgkAeHrnPrFCbARgNHVSGfbQHs+FjqmoTWXYc4VwBWCdA0D343fMykUZbmgSNkIAnvNaIYxvn3/g3v7dNXt/LIqrwSX8sSgA4GpwCQB4dKJzo3BNAlLKOXVIISgQALw9fsAtXi6A0dRJvtWRyrkMBE/CFGiZlCfnThD+WHQJcSEPYDR1UiuEsa3urBaa9icoNUYbQ/DEjUCpMQIaIy65VwhPAOlsTjGaOvFV62vPZY+fE4SnFLBKxgMAFqeA1bQ/wba6s/r94eyT7Vt6Ugav33HXl27FyXgA3WodJeYosrq1u2X7ZtqfAFikM53NKV9P+zYb4TCiaaBRALx1QirahDwPo3Q2pxjlIukuayEZD6wiISs3WNcUUAgAQKuzAqF6EfGt2b/5+Rvt8XzVQzaehpZwKaGg6thKn5gz7uK1Qlh5+NwedikAVqGgSvLL3TuJRoHuHgDyrQ5KmRQBp86ouC/ZQhQ5F8maBqciFE5Dq3NrL2BFb0FW+ap14TXOdRxrmRS0TMr1+PGmZnfrFQBg/4bp+N61Bsz2CeZf3iPxuAivqci3Oki4TFRHgIPDI5ovJbJ3TIBFKFmJRrUVtFYIe78TMldzhZdD6xm3DjBaM2e/IlxY6VnASsukhA2GOp6Vi5s3IrfFnbTWNeHeBaUVCqokcW6SxLlJQkGViP45eZVUBNid/bVdLfUHAaxOypU7Sb0AAAAASUVORK5CYII=",
-  "vg_run": "data:image/png;base64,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"
+  "trophy_press": "data:image/png;base64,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"
 };
       const IMG = {};
       const ASSET_LIST = [
         'bg_blue', 'bg_green', 'bg_purple', 'bg_pink', 'bg_yellow',
         'terrain', 'heart', 'dust', 'confetti', 'appear', 'disappear',
-        'vg_idle', 'vg_run', 'vg_jump', 'vg_djump', 'vg_fall', 'vg_hit',
         'nf_idle', 'nf_run', 'nf_jump', 'nf_djump', 'nf_fall', 'nf_hit',
         'md_idle', 'md_run', 'md_jump', 'md_djump', 'md_fall', 'md_hit',
         'pm_idle', 'pm_run', 'pm_jump', 'pm_djump', 'pm_fall', 'pm_hit',
@@ -1800,7 +1794,82 @@
         'fan_on'
       ];
 
+      // Draw the starter hero at the same native resolution as the existing sprites.
+      function makeVoltRunnerSprite(count, pose) {
+        const sheet = document.createElement('canvas');
+        sheet.width = count * 32;
+        sheet.height = 32;
+        const art = sheet.getContext('2d');
+
+        for (let frame = 0; frame < count; frame++) {
+          const running = pose === 'run';
+          const airborne = pose === 'jump' || pose === 'djump' || pose === 'fall';
+          const stride = running ? Math.round(Math.sin(frame * Math.PI / 6) * 4) : 0;
+          const bob = running ? Math.round(Math.abs(stride) / 3) : pose === 'idle' && frame >= 6 ? 1 : 0;
+          const lean = running || pose === 'djump' ? 2 : pose === 'hit' ? -1 : 0;
+          art.save();
+          art.translate(frame * 32, -bob);
+          const pixel = (color, x, y, w, h) => {
+            art.fillStyle = color;
+            art.fillRect(x, y, w, h);
+          };
+
+          // Backpack, legs and boots.
+          pixel('#10192d', 6, 14, 9, 11);
+          pixel('#376179', 7, 15, 6, 7);
+          pixel('#5df8d0', 7, 17, 3, 4);
+          const farBoot = 11 - stride;
+          const nearBoot = 18 + stride;
+          const lift = airborne ? 3 : 0;
+          pixel('#10192d', farBoot, 23 - lift, 7, 8);
+          pixel('#4c7288', farBoot + 1, 24 - lift, 5, 3);
+          pixel('#10192d', nearBoot, 23 - (airborne ? 1 : 0), 8, 8);
+          pixel('#e0edf3', nearBoot + 1, 24 - (airborne ? 1 : 0), 5, 4);
+          pixel('#58eec7', nearBoot + 2, 28 - (airborne ? 1 : 0), 5, 2);
+
+          // Armoured suit with an unmistakable diagonal power cell.
+          pixel('#10192d', 10, 14, 14, 12);
+          pixel('#dceaf0', 12, 15, 9, 9);
+          pixel('#809daa', 12, 22, 9, 2);
+          pixel('#297b78', 15, 17, 5, 5);
+          pixel('#8effd8', 17, 17, 2, 2);
+          pixel('#55e8c2', 16, 19, 2, 3);
+          const armY = airborne ? 14 : 17 + Math.round(-stride / 3);
+          pixel('#10192d', 21, armY, 6, 7);
+          pixel('#c1d7e3', 22, armY + 1, 4, 4);
+
+          // Two fins and an amber visor carry the silhouette at game scale.
+          art.translate(lean, 0);
+          pixel('#10192d', 7, 7, 19, 9);
+          pixel('#10192d', 9, 5, 14, 12);
+          pixel('#10192d', 9, 2, 4, 5);
+          pixel('#10192d', 13, 1, 4, 5);
+          pixel('#6df5d3', 10, 3, 2, 4);
+          pixel('#91ffe2', 14, 2, 2, 4);
+          pixel('#ecf5f7', 10, 6, 12, 3);
+          pixel('#a5c2d1', 8, 8, 4, 6);
+          pixel('#54798d', 10, 14, 13, 2);
+          pixel('#792f2b', 13, 8, 12, 6);
+          pixel('#ffb24f', 14, 9, 10, 4);
+          pixel(pose === 'hit' ? '#fff2d1' : '#ffe7a2', 15, 9, 6, 1);
+          pixel('#e47736', 20, 12, 4, 1);
+          art.restore();
+        }
+        return sheet;
+      }
+
       function preloadAllImages() {
+        const voltRunnerFrames = { idle: 11, run: 12, jump: 1, djump: 6, fall: 1, hit: 7 };
+        for (const [pose, count] of Object.entries(voltRunnerFrames)) {
+          IMG['vg_' + pose] = makeVoltRunnerSprite(count, pose);
+        }
+        const preview = document.createElement('canvas');
+        preview.width = preview.height = 32;
+        preview.getContext('2d').drawImage(IMG.vg_idle, 0, 0, 32, 32, 0, 0, 32, 32);
+        const portrait = document.querySelector('#hero-picker [data-hero="vg"] img');
+        portrait.src = preview.toDataURL();
+        portrait.style.objectFit = 'contain';
+
         return Promise.all(ASSET_LIST.map((key) => new Promise((resolve) => {
           const im = new Image();
           im.onload = () => { IMG[key] = im; resolve(); };
@@ -1823,7 +1892,7 @@
         // Every sprite call uses world coordinates; keep a margin for camera shake.
         if (dx + dw < camX - 64 || dx > camX + canvas.width / scale + 64) return;
         const im = IMG[imgKey];
-        if (!im || !im.complete || !im.naturalWidth) return;
+        if (!im || !(im instanceof HTMLCanvasElement || (im.complete && im.naturalWidth))) return;
         const f = ((Math.floor(frameIdx) % totalFrames) + totalFrames) % totalFrames;
         const sx = f * fw;
         ctx.save();
@@ -2007,6 +2076,19 @@
         return audioCtx;
       }
 
+      function playMusicBell(a, frequency, at) {
+        const voice = a.createOscillator();
+        const gain = a.createGain();
+        voice.type = 'sine';
+        voice.frequency.value = frequency;
+        gain.gain.setValueAtTime(0.001, at);
+        gain.gain.exponentialRampToValueAtTime(0.075, at + 0.025);
+        gain.gain.exponentialRampToValueAtTime(0.001, at + 0.42);
+        voice.connect(gain).connect(musicBus);
+        voice.start(at);
+        voice.stop(at + 0.43);
+      }
+
       function startBGM() {
         if (bgmInterval) return;
         // Biome-adaptive 16-bit Chiptune Arpeggio Counter-Melodies (per world 1..6)
@@ -2028,7 +2110,14 @@
           musicFilter.frequency.setTargetAtTime(inBossFight ? 9200 : currentStage === 3 ? 1750 : inSecretRoom ? 3600 : 7200, now, 0.09);
           // Biome transposition & waveform palette per stage
           const stageMult = currentStage === 2 ? 1.05946 : (currentStage === 3 ? 0.89090 : (currentStage === 4 ? 1.12246 : (currentStage === 5 ? 0.94387 : 1.0)));
-          const leadFreq = CYBER_LEAD[bgmStep % CYBER_LEAD.length] * stageMult;
+          const theme = WORLD_ART[currentStage - 1];
+          const inRift = activeVault?.kind === 'rift';
+          const inAmber = activeVault?.kind === 'amber';
+          const noteStep = Math.floor(bgmStep / (inRift ? 4 : 2)) % theme.notes.length;
+          const note = theme.notes[inRift ? theme.notes.length - 1 - noteStep : noteStep];
+          const themeLead = theme.root * 2 ** ((inAmber ? 0 : 1) + note / 12);
+          const leadFreq = inBossFight ? CYBER_LEAD[bgmStep % CYBER_LEAD.length] * stageMult
+            : bgmStep % 4 === 3 ? 0 : themeLead;
           const bassFreq = CYBER_BASS[bgmStep % CYBER_BASS.length] * stageMult;
           const arpList = BIOME_ARP[currentStage] || BIOME_ARP[1];
           const arpFreq = arpList[bgmStep % arpList.length];
@@ -2127,15 +2216,25 @@
             osc.start(t);
             osc.stop(t + 0.23);
           } else if (type === 'dash') {
-            // High-velocity thruster whip
-            playDrum('hihat', t, a);
-            osc.type = 'sawtooth';
-            osc.frequency.setValueAtTime(520, t);
-            osc.frequency.exponentialRampToValueAtTime(120, t + 0.16);
-            g.gain.setValueAtTime(0.18, t);
-            g.gain.linearRampToValueAtTime(0.001, t + 0.17);
+            // A bright ignition and a short descending body make a distinct dash cue.
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(390, t);
+            osc.frequency.exponentialRampToValueAtTime(112, t + 0.14);
+            g.gain.setValueAtTime(0.001, t);
+            g.gain.exponentialRampToValueAtTime(0.145, t + 0.013);
+            g.gain.exponentialRampToValueAtTime(0.001, t + 0.17);
             osc.start(t);
-            osc.stop(t + 0.17);
+            osc.stop(t + 0.18);
+            const ignition = a.createOscillator();
+            const spark = a.createGain();
+            ignition.type = 'sine';
+            ignition.frequency.setValueAtTime(760, t);
+            ignition.frequency.exponentialRampToValueAtTime(1380, t + 0.035);
+            spark.gain.setValueAtTime(0.055, t);
+            spark.gain.exponentialRampToValueAtTime(0.001, t + 0.065);
+            ignition.connect(spark).connect(a.destination);
+            ignition.start(t);
+            ignition.stop(t + 0.07);
           } else if (type === 'combo') {
             osc.type = 'triangle';
             const pitch = 440 * Math.pow(1.22, Math.min(6, (bounceCombo || 1)));
@@ -2677,7 +2776,6 @@
         }
         if (c === 'KeyC' || c === 'KeyV' || c === 'ControlLeft' || c === 'ControlRight' || k === 'c' || k === 'v') {
           dashRequested = true;
-          sfx('dash');
         }
         if (c === 'ShiftLeft' || c === 'ShiftRight' || c === 'KeyX' || c === 'KeyF' || c === 'KeyE' || c === 'KeyJ' || k === 'x' || k === 'f') {
           if (c === 'ShiftLeft' || c === 'ShiftRight') dashRequested = true;
@@ -3838,7 +3936,8 @@
           addTile(10, 3, 'crate3', 'fire');
           addTile(11, 3, 'brick');
           enemies.push({ type: 'plant', x: 10 * TILE + 2, y: FLOOR_Y - 3 * TILE - 42, w: 44, h: 42, vx: -1, dead: false, hitTimer: 0, state: 'idle', shootCd: 1.2 });
-          addMarioPipe(14, 1);
+          addTile(14, 1, 'cracked_brick');
+          addFruitArc(15, 0.7, 3, 'apple');
           enemies.push({ type: 'bat', x: 16 * TILE, y: FLOOR_Y - 4.5 * TILE, baseX: 16 * TILE, baseY: FLOOR_Y - 4.5 * TILE, rangeX: 110, w: 40, h: 28, vx: -75, dead: false, hitTimer: 0 });
           enemies.push({ type: 'mush', x: 18 * TILE, y: FLOOR_Y - 36, w: 32, h: 32, vx: -65, dead: false, hitTimer: 0, state: 'walk' });
           addMarioPipe(22, 2);
@@ -5385,14 +5484,22 @@
       function announceDiscovery(type, name) {
         document.getElementById('discovery-type').textContent = type;
         document.getElementById('discovery-name').textContent = name;
+        discovery.style.borderBottomColor = activeVault?.kind === 'amber' ? '#ffc866' : WORLD_ART[currentStage - 1].color;
         discoveryUntil = clock + 2.2;
+        const a = getAudio();
+        if (a) {
+          connectMusic(a);
+          const { root, notes } = WORLD_ART[currentStage - 1];
+          const intervals = activeVault?.kind === 'rift' ? [0, 7, 12] : [notes[0], notes[2], notes[3]];
+          intervals.forEach((interval, i) => playMusicBell(a, root * 2 ** (1 + interval / 12), a.currentTime + i * 0.085));
+        }
       }
 
       const introHints = {
         1: [
           { from: 2, to: 7, keyboard: 'Move right · Space to jump', touch: 'Hold RIGHT · Tap JUMP' },
-          { from: 12, to: 21, keyboard: 'C or Shift · Dash', touch: 'Tap DASH' },
-          { from: 43, to: 49, keyboard: 'Down · Enter the green pipe', touch: 'Enter the green pipe · Tap SLAM' }
+          { from: 11, to: 15, keyboard: 'C or Shift · Dash through the cracked block', touch: 'Tap DASH to break the cracked block' },
+          { from: 42, to: 48, keyboard: 'Optional route · Press ↓ on the glowing hatch', touch: 'Optional route · Tap SLAM on the glowing hatch' }
         ],
         3: [
           { from: 2, to: 18, keyboard: 'Space: swim up · Hold ↓ to dive', touch: 'Tap JUMP to swim up · Hold SLAM to dive' }
@@ -5574,14 +5681,11 @@
             });
             if (hero.trail.length > 7) hero.trail.pop();
           }
-        } else if (hero.trail && hero.trail.length > 0) {
-          hero.trail.shift();
         }
-        if (hero.trail) {
-          for (let i = hero.trail.length - 1; i >= 0; i--) {
-            hero.trail[i].alpha -= dt * 3.5;
-            if (hero.trail[i].alpha <= 0) hero.trail.splice(i, 1);
-          }
+        for (let i = hero.trail.length - 1; i >= 0; i--) {
+          const point = hero.trail[i];
+          point.alpha -= dt * (point.dash ? 5 : turboTimer > 0 ? 3.5 : 8);
+          if (point.alpha <= 0) hero.trail.splice(i, 1);
         }
         if (turboTimer > 0 && Math.random() < 0.45) {
           debris.push({
@@ -5726,7 +5830,7 @@
                 hero.onGround = true;
                 rememberSafeFooting();
                 camX = Math.max(0, hero.x - 240);
-                announceDiscovery('Hidden route discovered', 'Crystal Rift');
+                announceDiscovery('Hidden route discovered', I18N[lang].riftNames[currentStage - 1]);
               } else {
                 inSecretRoom = false;
                 activeVault = null;
@@ -6270,11 +6374,8 @@
         if (hero.dashTimer > 0) {
           hero.dashTimer = Math.max(0, hero.dashTimer - dt);
           if (!hero.trail) hero.trail = [];
-          hero.trail.unshift({ x: hero.x, y: hero.y, dir: hero.dir, squat: hero.squat, alpha: 0.85 });
+          hero.trail.unshift({ x: hero.x, y: hero.y, dir: hero.dir, squat: hero.squat, alpha: 0.85, dash: true });
           if (hero.trail.length > 5) hero.trail.pop();
-        } else if (hero.trail && hero.trail.length > 0 && turboTimer <= 0) {
-          hero.trail.forEach(tr => { tr.alpha -= dt * 4.5; });
-          hero.trail = hero.trail.filter(tr => tr.alpha > 0);
         }
 
         // Fireball Shot & Volt Dash Activation
@@ -6304,6 +6405,9 @@
           }
         }
 
+        const moveDir = Number(keys.right) - Number(keys.left);
+        if (moveDir !== 0) hero.dir = moveDir;
+
         if (dashRequested) {
           dashRequested = false;
           if (hero.dashCd <= 0 && hero.dashTimer <= 0 && !pipeAnim.active) {
@@ -6316,16 +6420,10 @@
             hero.squashY = 0.78;
             hero.vx = hero.dir * (isMaskTitan ? 670 : 620);
             if (currentStage !== 3 && hero.vy > 0) hero.vy = 0;
+            hero.trail.unshift({ x: hero.x, y: hero.y, dir: hero.dir, alpha: 1, dash: true });
             sfx('dash');
-            addPopup(hero.x, hero.y - 14, 'VOLT DASH!', '#38bdf8');
           }
         }
-
-        // Hero Movement & Stance
-        let moveDir = 0;
-        if (keys.left) moveDir -= 1;
-        if (keys.right) moveDir += 1;
-        if (moveDir !== 0) hero.dir = moveDir;
 
         // Crouch / Squat state (Duck under obstacles & bullets!)
         hero.squat = hero.onGround && keys.down;
@@ -7172,25 +7270,204 @@
       /* =========================================================================
        * 9. AUTHENTIC PIXEL ADVENTURE SPRITE RENDERER
        * ========================================================================= */
+      const WORLD_ART = [
+        { color: '#75e8aa', horizon: '#245455', root: 146.83, notes: [0, 7, 10, 12, 14, 10] },
+        { color: '#c9a2ff', horizon: '#49346e', root: 130.81, notes: [0, 3, 7, 12, 15, 10] },
+        { color: '#60dcf3', horizon: '#205567', root: 110, notes: [0, 7, 12, 15, 19, 14] },
+        { color: '#ffd0ed', horizon: '#575078', root: 164.81, notes: [0, 5, 9, 12, 16, 14] },
+        { color: '#ffc17c', horizon: '#683f34', root: 110, notes: [0, 1, 4, 7, 10, 12] },
+        { color: '#8db7ff', horizon: '#313d72', root: 146.83, notes: [0, 7, 12, 10, 17, 15] }
+      ];
+
+      function landscapeShape(color, points) {
+        ctx.fillStyle = color;
+        ctx.beginPath();
+        ctx.moveTo(...points[0]);
+        for (let i = 1; i < points.length; i++) ctx.lineTo(...points[i]);
+        ctx.closePath();
+        ctx.fill();
+      }
+
+      function distantIsland(x, y, size) {
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.scale(size, size);
+        landscapeShape('#41425e', [[-120, 0], [-90, -17], [-33, -23], [30, -11], [65, -19], [120, 0], [78, 29], [42, 35], [14, 82], [-15, 56], [-53, 49]]);
+        landscapeShape('#595772', [[-120, 0], [-90, -17], [-33, -23], [30, -11], [65, -19], [120, 0], [59, 12], [-25, 6], [-79, 16]]);
+        landscapeShape('#383c59', [[-79, 16], [-25, 6], [59, 12], [42, 35], [14, 82], [-15, 56]]);
+        const waterfall = ctx.createLinearGradient(0, 5, 0, 134);
+        waterfall.addColorStop(0, '#a6cbd877');
+        waterfall.addColorStop(1, '#a6cbd800');
+        landscapeShape(waterfall, [[48, 5], [58, 6], [55, 127], [45, 134]]);
+        ctx.restore();
+      }
+
+      function drawWorldLandmarks(vw) {
+        const margin = 360;
+        const span = vw + margin * 2;
+        const offset = vw * 0.66 + margin - camX * 0.075;
+        const x = ((offset % span) + span) % span - margin;
+        ctx.save();
+
+        if (currentStage === 4) {
+          // The cloud layer sits far beneath the playable deck.
+          const haze = ctx.createLinearGradient(0, 260, 0, VIRTUAL_H);
+          haze.addColorStop(0, '#d0abc000');
+          haze.addColorStop(1, '#d0abc076');
+          ctx.fillStyle = haze;
+          ctx.fillRect(0, 260, vw, VIRTUAL_H - 260);
+          const drift = (camX * 0.12) % 610;
+          ctx.fillStyle = '#a9a3c148';
+          for (let i = -1; i * 610 - drift < vw; i++) {
+            const left = i * 610 - drift;
+            ctx.beginPath();
+            ctx.ellipse(left + 145, 394, 235, 30, 0, 0, Math.PI * 2);
+            ctx.ellipse(left + 419, 410, 310, 41, 0, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          distantIsland(x - 279, 240, 0.48);
+          distantIsland(x + 228, 180, 0.36);
+          distantIsland(x, 190, 1.15);
+          ctx.restore();
+          return;
+        }
+
+        ctx.translate(x, 0);
+        switch (currentStage) {
+          case 1: {
+            // A split ridge and waterfall make the first vista recognisable at spawn.
+            landscapeShape('#254a49', [[-334, 454], [-235, 350], [-161, 317], [-112, 212], [-55, 177], [-22, 214], [40, 224], [89, 274], [171, 303], [230, 454]]);
+            landscapeShape('#37615a', [[-213, 373], [-112, 212], [-55, 177], [-22, 214], [-55, 219], [-82, 264], [-108, 274], [-137, 326]]);
+            landscapeShape('#2c5651', [[-22, 214], [40, 224], [89, 274], [171, 303], [192, 365], [98, 330], [49, 288]]);
+            const falls = ctx.createLinearGradient(0, 213, 0, 419);
+            falls.addColorStop(0, '#a1daca9c');
+            falls.addColorStop(1, '#65bebb12');
+            landscapeShape(falls, [[-47, 214], [-21, 214], [-29, 325], [-22, 416], [-69, 419], [-54, 327]]);
+            ctx.fillStyle = '#a4d7c04d';
+            ctx.beginPath();
+            ctx.ellipse(-43, 405, 86, 13, 0, 0, Math.PI * 2);
+            ctx.fill();
+            break;
+          }
+          case 2:
+            landscapeShape('#513e6b', [[-195, 428], [-139, 277], [-87, 245], [-55, 296], [-22, 144], [30, 107], [71, 237], [113, 175], [147, 221], [183, 427]]);
+            landscapeShape('#766087', [[-22, 144], [30, 107], [30, 282], [-39, 412]]);
+            landscapeShape('#655178', [[71, 237], [113, 175], [147, 221], [116, 311], [88, 350]]);
+            landscapeShape('#352842', [[-152, 420], [35, 276], [95, 270], [55, 310], [-103, 421]]);
+            break;
+          case 3:
+            ctx.fillStyle = '#21565e';
+            ctx.beginPath();
+            ctx.moveTo(-137, 431); ctx.lineTo(-137, 283);
+            ctx.quadraticCurveTo(-137, 189, 0, 159);
+            ctx.quadraticCurveTo(137, 189, 137, 283);
+            ctx.lineTo(137, 431); ctx.lineTo(96, 431); ctx.lineTo(96, 284);
+            ctx.quadraticCurveTo(96, 229, 0, 203);
+            ctx.quadraticCurveTo(-96, 229, -96, 284); ctx.lineTo(-96, 431);
+            ctx.closePath();
+            ctx.fill();
+            ctx.fillStyle = '#58959148';
+            ctx.fillRect(-144, 279, 57, 9);
+            ctx.fillRect(87, 279, 57, 9);
+            break;
+          case 5:
+            landscapeShape('#67483c', [[-167, 443], [-167, 369], [-124, 369], [-124, 324], [-83, 324], [-83, 273], [-54, 273], [-54, 215], [-12, 190], [19, 209], [41, 198], [67, 224], [67, 274], [104, 274], [104, 325], [140, 325], [140, 443]]);
+            landscapeShape('#4a3437', [[-34, 445], [-34, 282], [-13, 257], [24, 257], [44, 282], [44, 445]]);
+            landscapeShape('#91654a', [[-54, 215], [-12, 190], [19, 209], [41, 198], [67, 224], [36, 235], [-14, 228]]);
+            break;
+          case 6:
+            landscapeShape('#293b60', [[-140, 446], [-140, 305], [-93, 305], [-73, 247], [-48, 247], [-48, 190], [-23, 169], [-23, 124], [0, 89], [23, 124], [23, 169], [48, 190], [48, 247], [73, 247], [93, 305], [140, 305], [140, 446]]);
+            ctx.fillStyle = '#7bb6e55e';
+            ctx.fillRect(-5, 143, 10, 179);
+            for (let y = 203; y < 302; y += 22) {
+              ctx.fillRect(-35, y, 17, 3);
+              ctx.fillRect(18, y, 17, 3);
+            }
+            ctx.fillStyle = '#b2dcf09e';
+            ctx.fillRect(-2, 108, 4, 18);
+            break;
+        }
+        ctx.restore();
+      }
+
+      const RIFT_SILHOUETTES = [
+        [[-75, 74], [-81, -19], [-50, -78], [-16, -26], [19, -51], [68, 3], [78, 83]],
+        [[-65, 86], [-118, -9], [-73, -94], [-26, -35], [6, -114], [51, -55], [92, 21], [51, 94]],
+        [[-94, 43], [-59, -31], [-1, -59], [67, -37], [101, 21], [56, 86], [-20, 96]],
+        [[-130, -13], [-67, -52], [41, -62], [129, -21], [69, 32], [5, 72], [-61, 30]],
+        [[-112, 97], [-112, 31], [-71, 31], [-71, -16], [-41, -16], [-41, -67], [38, -67], [38, -16], [73, -16], [73, 31], [112, 31], [112, 97]],
+        [[-103, 65], [-103, -24], [-64, -24], [-64, -68], [64, -68], [64, -24], [103, -24], [103, 65], [45, 98], [-45, 98]]
+      ];
+
+      function drawVaultLandmark(vw) {
+        const room = activeVault;
+        if (!room) return;
+        const isRift = room.kind === 'rift';
+        const amber = room.kind === 'amber';
+        const accent = amber ? '#f5c37c' : WORLD_ART[currentStage - 1].color;
+        const roomTravel = Math.max(0, camX - room.startCol * TILE);
+        ctx.save();
+        ctx.translate(vw * 0.65 - roomTravel * 0.047, 211);
+        ctx.globalAlpha = 0.32;
+        if (isRift) {
+          // Each rift fractures around a different silhouette.
+          landscapeShape(accent, RIFT_SILHOUETTES[currentStage - 1]);
+          landscapeShape('#151929', [[-30, 68], [-12, 14], [-23, -6], [22, -47], [7, -10], [24, 10], [15, 43], [38, 68]]);
+        } else if (amber) {
+          landscapeShape(accent, [[-104, 105], [-104, -44], [-72, -44], [-72, -69], [72, -69], [72, -44], [104, -44], [104, 105], [71, 105], [71, -19], [-71, -19], [-71, 105]]);
+          landscapeShape('#ffdd9a', [[-28, -55], [0, -99], [28, -55], [0, -11]]);
+        } else {
+          ctx.strokeStyle = accent;
+          ctx.lineWidth = 9;
+          ctx.beginPath();
+          if (currentStage === 1) {
+            ctx.moveTo(-91, 114); ctx.quadraticCurveTo(-119, -53, 0, -82);
+            ctx.quadraticCurveTo(112, -41, 94, 114);
+            ctx.moveTo(-70, 114); ctx.quadraticCurveTo(-60, 26, 24, -30);
+          } else if (currentStage === 2) {
+            ctx.moveTo(-115, 92); ctx.lineTo(-54, -59); ctx.lineTo(-23, 20);
+            ctx.lineTo(49, -100); ctx.lineTo(100, 81);
+          } else if (currentStage === 3) {
+            ctx.ellipse(0, 15, 112, 87, 0, Math.PI, Math.PI * 2);
+            ctx.moveTo(-82, 117); ctx.lineTo(-82, 13);
+            ctx.moveTo(82, 117); ctx.lineTo(82, 13);
+          } else if (currentStage === 4) {
+            ctx.ellipse(0, 10, 119, 79, 0, 0, Math.PI * 2);
+            ctx.moveTo(-135, 10); ctx.lineTo(135, 10);
+          } else if (currentStage === 5) {
+            ctx.moveTo(-111, 102); ctx.lineTo(-111, -13); ctx.lineTo(-69, -13);
+            ctx.lineTo(-69, -64); ctx.lineTo(69, -64); ctx.lineTo(69, -13);
+            ctx.lineTo(111, -13); ctx.lineTo(111, 102);
+          } else {
+            ctx.moveTo(-117, 96); ctx.lineTo(-117, -11); ctx.lineTo(-64, -11);
+            ctx.lineTo(-64, -66); ctx.lineTo(64, -66); ctx.lineTo(64, -11);
+            ctx.lineTo(117, -11); ctx.lineTo(117, 96);
+            ctx.moveTo(0, -66); ctx.lineTo(0, 105);
+          }
+          ctx.stroke();
+        }
+        ctx.restore();
+      }
+
       function drawSecretWorldBackground(vw) {
         ctx.save();
         if (activeVault?.kind === 'rift') {
           const grad = ctx.createLinearGradient(0, 0, 0, VIRTUAL_H);
           grad.addColorStop(0, '#090514');
-          grad.addColorStop(0.5, '#1e1b4b');
-          grad.addColorStop(1, '#0f766e');
+          grad.addColorStop(0.5, '#171631');
+          grad.addColorStop(1, WORLD_ART[currentStage - 1].horizon);
           ctx.fillStyle = grad;
           ctx.fillRect(0, 0, vw, VIRTUAL_H);
           const offset = (camX * 0.16) % 160;
           for (let x = -offset; x < vw + 160; x += 80) {
-            ctx.fillStyle = 'rgba(56, 189, 248, 0.22)';
+            ctx.fillStyle = 'rgba(56, 189, 248, 0.11)';
             ctx.beginPath();
             ctx.moveTo(x, VIRTUAL_H);
             ctx.lineTo(x + 28, 120);
             ctx.lineTo(x + 56, VIRTUAL_H);
             ctx.closePath();
             ctx.fill();
-            ctx.fillStyle = 'rgba(192, 132, 252, 0.28)';
+            ctx.fillStyle = 'rgba(192, 132, 252, 0.14)';
             ctx.beginPath();
             ctx.moveTo(x + 20, 0);
             ctx.lineTo(x + 42, 170);
@@ -7201,7 +7478,7 @@
           for (let i = 0; i < 20; i++) {
             const x = (i * 89 + clock * 18) % vw;
             const y = 50 + ((i * 53) % (VIRTUAL_H - 120)) + Math.sin(clock * 2 + i) * 10;
-            ctx.fillStyle = i % 2 === 0 ? '#67e8f9' : '#e879f9';
+            ctx.fillStyle = i % 2 === 0 ? WORLD_ART[currentStage - 1].color : '#e879f9';
             ctx.fillRect(x, y, 3.5, 3.5);
           }
         } else if (activeVault?.kind === 'amber') {
@@ -7427,6 +7704,7 @@
       function drawTiledBackground(vw) {
         if (inSecretRoom) {
           drawSecretWorldBackground(vw);
+          drawVaultLandmark(vw);
           return;
         }
 
@@ -7435,6 +7713,10 @@
         if (currentStage === 3) {
           skyGrad.addColorStop(0, '#042f2e');
           skyGrad.addColorStop(1, '#0f172a');
+        } else if (currentStage === 4) {
+          skyGrad.addColorStop(0, '#202340');
+          skyGrad.addColorStop(0.62, '#51425b');
+          skyGrad.addColorStop(1, '#a27785');
         } else if (currentStage === 5) {
           skyGrad.addColorStop(0, '#450a0a');
           skyGrad.addColorStop(1, '#18181b');
@@ -7457,7 +7739,7 @@
         const bgImg = IMG[key];
         if (bgImg && bgImg.complete && bgImg.naturalWidth) {
           ctx.save();
-          ctx.globalAlpha = 0.2;
+          ctx.globalAlpha = currentStage === 4 ? 0.08 : 0.16;
           const tileSize = 64;
           const offsetX = Math.floor((camX * 0.16) % tileSize);
           const offsetY = Math.floor((clock * 10) % tileSize);
@@ -7479,8 +7761,9 @@
           5: 'rgba(251, 146, 60, 0.09)',
           6: 'rgba(34, 211, 238, 0.08)'
         };
-        ctx.fillStyle = rayColors[currentStage] || rayColors[1];
-        for (let r = 0; r < 4; r++) {
+        ctx.fillStyle = rayColors[currentStage];
+        const rayCount = currentStage === 2 || currentStage === 6 ? 0 : 2;
+        for (let r = 0; r < rayCount; r++) {
           const rx = ((r * 260 - camX * 0.05) % (vw + 320) + (vw + 320)) % (vw + 320) - 160;
           ctx.beginPath();
           ctx.moveTo(rx, 0);
@@ -7544,16 +7827,6 @@
             ctx.fillRect(x + 122, VIRTUAL_H - 183, 40, 12);
             ctx.fillRect(x + 32, VIRTUAL_H - 226, 130, 8);
           }
-        } else if (currentStage === 4) {
-          // Sky Islands: Distant Floating Citadels & Cloud Banks
-          ctx.fillStyle = 'rgba(244, 114, 182, 0.28)';
-          for (let x = -fOff - 320; x < vw + 320; x += 320) {
-            ctx.fillRect(x + 70, 135, 110, 26);
-            ctx.fillRect(x + 95, 161, 60, 18);
-            ctx.fillStyle = 'rgba(125, 211, 252, 0.35)';
-            ctx.fillRect(x + 118, 161, 10, 95);
-            ctx.fillStyle = 'rgba(244, 114, 182, 0.28)';
-          }
         } else if (currentStage === 5) {
           // Abandoned Ruins: Stepped Ancient Pyramids & Solar Eclipse
           ctx.fillStyle = 'rgba(251, 146, 60, 0.22)';
@@ -7584,6 +7857,8 @@
           }
         }
         ctx.restore();
+
+        drawWorldLandmarks(vw);
 
         // 1e. Ambient Glowing Fireflies / Starlight Motes (Subtle Atmospheric World Polish)
         ctx.save();
@@ -7804,6 +8079,44 @@
         ctx.beginPath();
         ctx.arc(cx - dir * 3, en.y - 8, 2.5, 0, Math.PI * 2);
         ctx.fill();
+        ctx.restore();
+      }
+
+      const reducedDashMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+      function drawDashTrail() {
+        if (pipeAnim.active || hero.disappearing || reducedDashMotion.matches) return;
+        const points = (hero.trail || []).filter(point => point.dash && point.alpha > 0);
+        if (!points.length) return;
+        const direction = Math.sign(hero.vx) || hero.dir;
+        let head = { x: hero.x, y: hero.y };
+        ctx.save();
+        for (const point of points) {
+          // Never connect samples across teleports, turnarounds or a long frame.
+          if (Math.hypot(point.x - head.x, point.y - head.y) > 50) break;
+          const headX = head.x + hero.w / 2 - direction * 9;
+          const tailX = point.x + hero.w / 2 - point.dir * 10;
+          const headY = head.y + hero.h * 0.45;
+          const tailY = point.y + hero.h * 0.45;
+          ctx.globalAlpha = point.alpha * 0.72;
+          ctx.fillStyle = '#32e2c2';
+          ctx.beginPath();
+          ctx.moveTo(headX, headY - 9 * point.alpha);
+          ctx.lineTo(tailX, tailY - 4 * point.alpha);
+          ctx.lineTo(tailX - point.dir * 8, tailY + 5);
+          ctx.lineTo(headX, headY + 7 * point.alpha);
+          ctx.closePath();
+          ctx.fill();
+          ctx.strokeStyle = '#defff2';
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.moveTo(headX, headY - 2);
+          ctx.lineTo(tailX, tailY - 2);
+          ctx.stroke();
+          ctx.fillStyle = '#ffce75';
+          ctx.fillRect(tailX - point.dir * 11, tailY + 7, 5, 2);
+          head = point;
+        }
         ctx.restore();
       }
 
@@ -8120,7 +8433,26 @@
           ctx.lineWidth = 2.5;
           ctx.strokeRect(sp.x, sp.y, sp.w, 16);
 
-          // Only show exit prompt inside the Secret Vault so overworld secret pipes are not spoiled!
+          // The first secret introduces the marked hatch without revealing later entrances.
+          if (currentStage === 1 && sp.col === 46 && sp.isWarp && !inSecretRoom) {
+            const center = sp.x + sp.w / 2;
+            ctx.save();
+            ctx.fillStyle = '#061e27';
+            ctx.fillRect(sp.x + 3, sp.y + 3, sp.w - 6, 10);
+            ctx.fillStyle = '#91ffdc';
+            ctx.fillRect(sp.x + 7, sp.y + 7, sp.w - 14, 2);
+            ctx.globalAlpha = 0.72 + Math.sin(clock * 4) * 0.19;
+            ctx.strokeStyle = '#91ffdc';
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.moveTo(center - 8, sp.y - 16);
+            ctx.lineTo(center, sp.y - 9);
+            ctx.lineTo(center + 8, sp.y - 16);
+            ctx.stroke();
+            ctx.restore();
+          }
+
+          // Exit prompt inside the room.
           if (sp.isWarp && sp.isExit && inSecretRoom) {
             const bounceY = Math.sin(clock * 7) * 4;
             ctx.font = '900 11px "Segoe UI", sans-serif';
@@ -9502,6 +9834,7 @@
         });
 
         // 11. Playable Hero (With Mario crouch, duck squish, pipe rim clipping & portal entry!)
+        drawDashTrail();
         const blink = state !== 'celebrating' && hero.invuln > 0 && Math.floor(hero.invuln * 16) % 2 === 0;
         // 3-Second Visual Cyber Energy Shield
         if (hero.invuln > 0 && state === 'playing') {
@@ -9583,7 +9916,7 @@
             // Render Neon Ghost Afterimage Trails during Overcharge Turbo!
             if (hero.trail && hero.trail.length > 0) {
               hero.trail.forEach((tr, idx) => {
-                if (tr.alpha <= 0) return;
+                if (tr.alpha <= 0 || tr.dash) return;
                 ctx.save();
                 ctx.globalAlpha = tr.alpha * 0.55;
                 ctx.shadowColor = (idx % 2 === 0) ? '#38bdf8' : '#ec4899';
